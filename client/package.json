@@ -14,7 +14,8 @@
     "employee-seating-management": "file:..",
     "lucide-react": "^0.511.0",
     "react": "^19.1.1",
-    "react-dom": "^19.1.1"
+    "react-dom": "^19.1.1",
+    "serve": "^14.2.6"
   },
   "devDependencies": {
     "vite": "^7.1.3"
